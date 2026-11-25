@@ -47,3 +47,6 @@ Depois:<br>
 - Fórmulas Avançadas.<br>
 - Validação de Dados.<br>
 - Tabelas Dinâmicas.<br>
+
+## Observação:<br>
+Todos dos dados utilizados no controle de processos são fictícios, e foram utilizados apenas para demonstrar a funcionalidade do controle.
